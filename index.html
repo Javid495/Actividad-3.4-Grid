@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<!-- Contenedor principal y quien sera mi grid responsiva -->
+<body class="container">
+    <!-- Cotenedor y grid del header la pagina -->
+    <header class="encabezado">
+        <!-- Logo junto al nombre de la pagina -->
+        <div class="encabezado__logo">
+            <img class="imagen--logo" src="img/image.png" alt="">
+            <p class="encabazado__texto">Consecionario</p>
+        </div>
+
+        <!-- Links de la barra de navegacion -->
+        <nav class="encabezado__menu">
+            <a href="" class="encabezado__link">Inicio</a>
+            <a href="" class="encabezado__link">Catalogo</a>
+            <a href="" class="encabezado__link">Taller</a>
+            <a href="" class="encabezado__link">Ver Mas</a>
+        </nav>
+    </header>
+
+    <!-- Contenido main -->
+    <main class="main">
+
+        <!-- Parte principal del contenido o tarjeta de presentacion de la pagina -->
+        <section class="main__poster">
+            <!-- imagen principal -->
+            <img class="imagen--cartelera" src="img/FA2CD5WEAVGWNIE7AXEO5UEBJQ.avif" alt="">
+            <h2 class="main__titulo">Tu nueva obsecion sobre ruedas</h2>
+            <p class="main__texto">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ducimus, id!</p>
+            <button class="boton boton--poster">Ver mas</button>
+        </section>
+        
+        <!-- Subtitulo -->
+        <h2 class="subtitulos">Algunos de nuestros vehiculos mas recomendados: </h2>
+
+        <!-- Galeria de productos -->
+        <section class="main__galeria">
+            <div class="main__tarjetas">
+                <img class="main__imagen" src="img/Porsche 911 carreta .jfif" alt="">
+                <div class="main__informacion">
+                    <h2>Porsche 911 Carrera</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+            <div class="main__tarjetas">
+                <img class="main__imagen"  src="img/Dodge Challenger.jpg" alt="">
+                <div class="main__informacion">
+                    <h2>Dodge Challenger</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+            <div class="main__tarjetas">
+                <img class="main__imagen"  src="img/Ford Mustang.jfif" alt="">
+                <div class="main__informacion">
+                    <h2>Ford Mustang</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+            <div class="main__tarjetas">
+                <img class="main__imagen"  src="img/Mazda Rx-7.jfif" alt="">
+                <div class="main__informacion">
+                    <h2>Mazda Rx-7</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+            <div class="main__tarjetas">
+                <img class="main__imagen" src="img/Nissan Skyline r34.jfif" alt="">
+                <div class="main__informacion">
+                    <h2>Nissan Skyline r34</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+            <div class="main__tarjetas">
+                <img class="main__imagen" src="img/Bmw m3 gtr.jfif" alt="">
+                <div class="main__informacion">
+                    <h2>BMW M3 GTR</h2>
+                    <p>Precio: $10.000.000</p>
+                    <button class="boton">Ver mas...</button>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="subtitulos">Algunos Testimonis de nuestros clientes:</h2>
+
+        <!-- Apartado de testimonios de usuario -->
+        <section class="main__testimonios">
+            <div class="main__clientes">
+                <img class="image__icono-usuario" src="img/user.png" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit illum distinctio iusto vitae ea animi ipsum, odit explicabo deserunt optio.</p>
+                <div class="main__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+            </div>
+            <div class="main__clientes">
+                <img class="image__icono-usuario" src="img/user.png" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta praesentium, enim quo reiciendis facere ducimus dolore corrupti nemo dolores odit.</p>
+                <div class="main__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+            </div>
+            <div class="main__clientes">
+                <img class="image__icono-usuario" src="img/user.png" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero officia corrupti, ad quibusdam illum quae ratione quisquam a ab error?</p>
+                <div class="main__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="subtitulos">Deseas Programar un cita con nosotros haslo en el siguiente formulario: </h2>
+
+        <!-- Formulario de contacto -->
+        <section class="main__formulario">
+            <div class="formulario__campos">
+                <label class="formulario__dato" for="">Nombre:</label>
+                <br>
+                <input class="formulario__campo" placeholder="Ingrese su nombre: " type="text">
+            </div>
+            <div class="formulario__campos">
+                <label class="formulario__dato" for="">Edad:</label>
+                <br>
+                <input class="formulario__campo" placeholder="Ingrese su edad:" type="number">
+            </div>
+            <div class="formulario__campos">
+                <label class="formulario__dato" for="">Correo Electronico:</label>
+                <br>
+                <input class="formulario__campo formulario__campo--desper" placeholder="Ingrese su correo electronico" type="email" name="" id="">
+            </div>
+            <div class="formulario__campos">
+                <label class="formulario__dato" for="">Telefono:</label>
+                <br>
+                <input class="formulario__campo" type="number" placeholder="Ingrese su numero telefonico" name="" id="">
+            </div>
+            <button class="boton boton--formulario">Enviar</button>
+        </section>
+    </main>
+
+    <!-- Pie de la pagina -->
+    <footer class="footer">
+        <div class= "footer__conctatanos">
+            <h2 class="subtitulo">Derechos reservados a concesionario</h2>
+            <br>
+            <h2 class="subtitulo">Conctatanos</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maxime asperiores velit soluta veniam doloremque reiciendis, odit libero alias beatae ratione, natus quisquam modi officiis pariatur nostrum reprehenderit. Pariatur, praesentium eligendi.</p>
+        </div>
+        <div class="footer__redes">
+            <p><span class="footer__logos"><i class='bxr  bx-message-circle-detail'></i></span>Facebook</p>
+            <p><span class="footer__logos"><i class='bxr  bx-camera-alt'></i> </span>instagram</p>
+            <p><span class="footer__logos"><i class='bxr  bx-video' ></i></span>Youtube</p>
+        </div>
+    </footer>
+</body>
+</html>

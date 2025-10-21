@@ -1,0 +1,266 @@
+/* Primero que nada resetar las margenes del proyecto */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Nunito Sans", sans-serif; /* Tipografia de toda la pagina */
+}
+
+/* mis customs propiertys del proyecto... */
+:root{
+    --Primario: tomato;
+}
+
+/* El contenedor principal de toda la pagina la hacemos responsiva */
+.container{
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-columns: 1fr;
+}
+
+/* Grid del header */
+.encabezado{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100px;
+    align-items: center;
+    padding: 5px;
+    background-color: var(--Primario);
+}
+
+/* Estilos del logo */
+.encabezado__logo{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+/* Texto acompañado del logo */
+.encabazado__texto{
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* menu de navegacion (links) */
+.encabezado__menu{
+    display: flex;
+    gap: 6em;
+}
+
+/* Estilos de los links */
+.encabezado__link{
+    color: white;
+    text-decoration: none;
+    transition: all 1s;
+}
+
+.encabezado__link:hover{
+    color: crimson;
+}
+
+/* Medidas del logo del header */
+.imagen--logo{
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+}
+
+/* Grid con capa de la secction principal o hero */
+.main__poster{
+    display: grid;
+    grid-template-areas: "Cartelera";
+    height: 80vh;
+    width: 100%;
+}
+
+/* Medidas aplicadas en la imagen principal */
+.imagen--cartelera{
+    grid-area: Cartelera;
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+
+/* estilos aplicados a cada etiqueta de texto dentro de la imagen */
+.main__titulo,
+.main__texto,
+.boton--poster {
+    grid-area: Cartelera;
+    position: absolute;
+    color: white;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6); /* Mejora legibilidad */
+    text-align: center;
+    left: 50%;
+    transform: translateX(-50%); /* Centrado horizontal */
+    text-shadow: 2px 2px 2px black;
+}
+
+/* Posicionamiento de las etiqutas */
+.main__titulo {
+    top: 35%;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.main__texto {
+    top: 50%;
+    font-size: 1.1rem;
+    width: 80%;
+}
+
+/* Estilos de todos los botones de la pagina */
+.boton {
+    top: 65%;
+    background-color: var(--Primario);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Hover de los botones */
+.boton:hover {
+    background-color: #e5533d;
+}
+
+/* Estilo aplicado en los subtirulos de los apartados */
+.subtitulos{
+    margin-left: 30px;
+}
+
+/* Aplicacion de grid de la galeria del consecionario */
+.main__galeria{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 2em;
+    padding: 30px;
+    justify-content: center;
+}
+
+/* Estilos y ediciones de las tarjetas del catalogo */
+.main__tarjetas{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* Ajustes de las imagenes de la galeria */
+.main__imagen{
+    object-fit: cover;
+    width: 300px;
+    height: 200px;
+}
+
+/* Ajustes de la informacion de la tarjeta */
+.main__informacion{
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Aplicacion de la grid en el apartado de testimonios */
+.main__testimonios{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3em;
+    border-radius: 10px;
+    margin-top: 30px;
+    justify-items: center;
+    align-items: center;
+}
+
+/* Estilos delas tarjetas de comentarios */
+.main__clientes{
+    padding: 20px;
+    background-color: var(--Primario);
+    color: white;
+    border: 2px solid black;
+    margin: 40px;
+    border-radius: 30px;
+}
+
+/* Estilos de los iconos de usuario */
+.image__icono-usuario{
+    display: flex;
+    justify-self: center;
+    margin-bottom: 30px;
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+}
+
+/* Estilos de la clasificacion de estrellas */
+.main__rating{
+    font-size: 30px;
+    text-align: center;
+    color: yellow;
+}
+
+/* Aplicacion de la grid en el formulario */
+.main__formulario{
+    display: grid;
+    height: 15%;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    border: 2px solid black;
+    gap: 20px;
+    border-radius: 40px;
+    padding: 40px;
+    margin: 3em 10em 3em 10em;
+}
+
+/* Centrado del contenedor de las celdas del formulario */
+.formulario__campos{
+    justify-self: center;
+}
+
+/* Ediciones de los inputs del formulario */
+.formulario__campo{
+    width: 60vh;    
+    margin-bottom: 40px;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    height: 25px;
+}
+
+/* Pseudoelemento para el boton del formulario  */
+.boton--formulario{
+    grid-column: span 2;
+    width: 20%;
+    justify-self: center;
+}
+
+.footer{
+    display: grid;
+    background-color: var(--Primario);
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.footer__redes{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer__logos{
+    padding-right: 10px;
+    font-size: 25px;
+}
